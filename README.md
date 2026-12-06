@@ -44,9 +44,9 @@ Without path, policies are written by lawyers, audits are done ad-hoc by enginee
 ## Repo structure
 
 ```
-SPEC.md — main spec v0.4 EN
-SPEC-RU.md — RU version v0.4
-maqs-way-standard.json — machine-readable v0.4.0 (8 principles P1-P8)
+SPEC.md — main spec v0.4.1 EN
+SPEC-RU.md — RU version v0.4.1
+maqs-way-standard.json — machine-readable v0.4.1 (8 principles P1-P8)
 conformance/ — valid/invalid vectors + manifest.json
 evals/ — how to run LoCoMo/LongMemEval
 docs/ — mapping to MAQS, landscape, outreach drafts, articles
