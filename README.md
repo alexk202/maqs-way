@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24348945.svg)](https://doi.org/10.5281/zenodo.24348945)
 
-**Status:** v0.4 — sync and specification release (the two MAQS syncs folded into the canon, the four deferrals from the previous release closed, core reference MAQS v1.11; open known gaps: the v0.5 list in SPEC §6)
+**Status:** v0.4.1 — core-reference sync release (canon content unchanged from the previous release; core reference moved to MAQS v1.11; open known gaps: the v0.5 list in SPEC §6)
 **Core:** MAQS v1.11 remains audit core: https://github.com/alexk202/memory-architecture-standard
 
 > **Formula:** MAQS = practical audit of architecture and typical failures (how to verify)

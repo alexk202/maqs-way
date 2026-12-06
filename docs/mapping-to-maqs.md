@@ -1,4 +1,4 @@
-# Mapping MAQS v1.11 → MAQS-Way v0.3
+# Mapping MAQS v1.11 → MAQS-Way v0.4.1
 
 | MAQS Section | Typical failure | Way property | Verification |
 |---|---|---|---|
