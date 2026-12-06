@@ -1,6 +1,6 @@
 # MAQS-Way — Common Path from Policies to Implementation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24348945.svg)](https://doi.org/10.5281/zenodo.24348945)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24898596.svg)](https://doi.org/10.5281/zenodo.24898596)
 
 **Status:** v0.4.1 — core-reference sync release (canon content unchanged from the previous release; core reference moved to MAQS v1.11; open known gaps: the v0.5 list in SPEC §6)
 **Core:** MAQS v1.11 remains audit core: https://github.com/alexk202/memory-architecture-standard
