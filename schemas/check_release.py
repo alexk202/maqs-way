@@ -159,18 +159,25 @@ def check_g0(target, prev, prev_display, root=None):
     # release. Earlier revisions also prefixed prev_display with a second
     # "v" ("vv0.3"), so the three stamp-form tokens never matched and the
     # check ran on the bare numeric alone.
+    # The stamp forms are matched as whole version tokens: a substring hit
+    # must not run into a further version component, or the previous stamp
+    # collides with the target that extends it ("v0.4" inside "v0.4.1",
+    # "0.4.0" inside "0.4.0.1"), and every correct new stamp is reported as
+    # a stale one. The lookahead forbids only a continuation into another
+    # component ("v0.4.1", "v0.40"), not an ordinary sentence-final dot, so
+    # a genuine stale mention at the end of a line is still caught. Same
+    # reason as the lookahead in _G8_MENTION_RE.
     stale = [prev_display, f"Way {prev_display[1:]}", _json_stamp(prev)]
+    stale_res = [(tok, re.compile(re.escape(tok) + r"(?!\.?\d)")) for tok in stale]
     for name, text in (("SPEC.md", spec), ("SPEC-RU.md", ru)):
         pre_history = text.split("## 7.")[0] if "## 7." in text else text
         for line in pre_history.splitlines():
             ticks = [s.span() for s in _G8_TICKS_RE.finditer(line)]
-            for tok in stale:
-                start = line.find(tok)
-                while start != -1:
-                    if not any(a <= start < b for a, b in ticks):
+            for tok, rx in stale_res:
+                for m in rx.finditer(line):
+                    if not any(a <= m.start() < b for a, b in ticks):
                         ok = fail(f"G0 stale {tok!r} outside §7 in {name}")
                         break
-                    start = line.find(tok, start + 1)
     if ok:
         print(f"G0 ok (stamps v{target} / JSON {json_stamp} / model frozen / masked absent)")
     return ok
