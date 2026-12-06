@@ -1,8 +1,8 @@
-# MAQS-Way v0.4 — Common Path from Policies to Implementation for Long-Term AI Memory
+# MAQS-Way v0.4.1 — Common Path from Policies to Implementation for Long-Term AI Memory
 
-**Status:** v0.4 — sync and specification release (the two MAQS syncs folded into the canon, the four deferrals from the previous release closed, core reference moved to MAQS v1.10; open known gaps: the v0.5 list in §6), normative file name `SPEC.md`, revision date 2026-10-27
+**Status:** v0.4.1 — core-reference sync release (canon content unchanged from the previous release; core reference moved to MAQS v1.11; open known gaps: the v0.5 list in §6), normative file name `SPEC.md`, revision date 2026-12-06
 **Author:** Aleksandr Kossarev
-**Relation to MAQS:** MAQS v1.10 remains technical audit core (MAQS repo). Way is overlay: model + lifecycle + measurable verification.
+**Relation to MAQS:** MAQS v1.11 remains technical audit core (MAQS repo). Way is overlay: model + lifecycle + measurable verification.
 **License note:** Sources referenced under their respective licenses. This spec is Apache-2.0.
 
 ## 0. Industry Diagnosis
@@ -622,7 +622,7 @@ expectation to another layer's answer.
 ### 3.5 Reporting
 
 config: system config, embedding model version, policy version
-standard_version: MAQS 1.10 + Way 0.4
+standard_version: MAQS 1.11 + Way 0.4.1
 test_scenarios: LoCoMo/LongMemEval/MemoryAgentBench + negative + deletion lattice + restore drill + round-trip
 results: per-metric + per-invariance + limitations
 exceptions: documented per-item with justification
@@ -763,7 +763,7 @@ their numbers.
 Each profile is subset of Way + refs to MAQS items.
 
 
-## 5. Mapping to MAQS v1.10
+## 5. Mapping to MAQS v1.11
 
 0 Map → 2.1 data model + provenance
 A Input validation → 2.4 Content-as-Data + OWASP ASI06
@@ -782,7 +782,7 @@ I7 diagnostic self-interrogation → supplementary signal, not evidence.
 
 ## 6. Next Steps
 
-1. This file is `SPEC.md` v0.4 — normative file name, status release (the two MAQS syncs and the four remaining deferrals closed in this release by an owner-signed canon commit; open gaps: the v0.5 list below).
+1. This file is `SPEC.md` v0.4.1 — normative file name, status release (the two MAQS syncs and the four remaining deferrals closed in this release by an owner-signed canon commit; open gaps: the v0.5 list below).
 2. Backlog v0.5 (deferred line by line by this release decision — no silent rollover; details and per-entry rationale in `docs/v0.4-candidates-from-maqs-1.8.1.md` and `docs/v0.4-canon/`):
    - Carried over to v0.5, not closed in this release: executable
      behavioral harness (LoCoMo/LongMemEval runs) + D9 behavioral test; live
@@ -834,3 +834,5 @@ alignment; P4 on other memory systems; the retargeted deferred entries.
 `schema_version way-v0.1.3` FROZEN (model unchanged — asserted fact).
 
 > Check not that the mechanism exists. Check that it works.
+
+- **v0.4 → v0.4.1 (2026-12-06, owner signature):** core-reference sync release — canon content unchanged from v0.4; the only canon-adjacent delta is the MAQS reference sync v1.10 → v1.11 (Status and Relation lines in the header, §3.5 standard_version, §5 heading; `maqs_core_reference` in JSON; version references only — no formulation, threshold, or vector changes). MAQS v1.11 (2026-12-06) adds three numbered items — D13 derived ranking value persisted into its source field [CRIT], I17 monitoring contract matches the store's declared policy [IMP], D14 ranking signal derived from past retrieval outcomes [IMP] — and records a second closure of its reference loop, RETRIEVAL → RETRIEVAL. The item set changed, so under `docs/core-reference-policy.md` the reference moves whatever the version number says. The three items are collected as candidate rows 18–20 in `docs/v0.4-candidates-from-maqs-1.8.1.md` for folding at v0.5; this release folds none of them and changes no formulation. OPEN known gaps: unchanged from v0.4 — the v0.5 list in §6; none closed, none retargeted, and no entry targets this release. `schema_version way-v0.1.3` FROZEN (model unchanged — asserted fact). Open-gap status against the gate's tracked list: B4, E10/E11, I10/I11/I12, I14, I15, P9/P10 and 0.5a/0.6a were all closed at v0.3 and none is reopened by this release; the open gaps are the v0.5 list in §6, and none of them targets v0.4.1.
